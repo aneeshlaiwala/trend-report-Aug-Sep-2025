@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Market Research Trends Report: August-September 2025</title>
+  <style>
+    /* Base */
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Open Sans','Helvetica Neue',sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#333;line-height:1.6}
+    .container{max-width:1200px;margin:0 auto;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+
+    /* Header */
+    .header{background:linear-gradient(135deg,#1e3c72 0%,#2a5298 100%);color:#fff;padding:60px 40px;text-align:center;position:relative;overflow:hidden}
+    .header::before{content:'';position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1440 320%22><path fill=%22%23ffffff%22 fill-opacity=%220.1%22 d=%22M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,133.3C960,128,1056,96,1152,90.7C1248,85,1344,107,1392,117.3L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z%22></path></svg>') no-repeat bottom;background-size:cover}
+    .brand-name{font-size:1.8em;font-weight:800;margin-top:20px;position:relative;z-index:2}
+    .brand-tagline{font-size:.95em;opacity:.9;margin-top:6px;position:relative;z-index:2}
+
+    /* Footer */
+    .footer{background:#1e3c72;color:#fff;padding:40px;text-align:center}
+    a.footer-link{color:#fff;text-decoration:underline}
+
+    /* Reusable Cube */
+    .logo-container{display:inline-block;margin-bottom:30px;perspective:1000px;position:relative;z-index:2}
+    .cube{--cube-size:80px;width:var(--cube-size);height:var(--cube-size);position:relative;transform-style:preserve-3d;animation:rotateCube 4s infinite linear}
+    @keyframes rotateCube{0%{transform:rotateX(0) rotateY(0)}100%{transform:rotateX(360deg) rotateY(360deg)}}
+    .cube-face{position:absolute;width:var(--cube-size);height:var(--cube-size);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-size:calc(var(--cube-size) * 0.3);font-weight:800;color:#fff}
+    .front{background:linear-gradient(135deg,rgba(102,126,234,.85),rgba(118,75,162,.85));transform:translateZ(calc(var(--cube-size)/2))}
+    .back{background:linear-gradient(135deg,rgba(0,221,136,.85),rgba(102,126,234,.85));transform:rotateY(180deg) translateZ(calc(var(--cube-size)/2))}
+    .left{background:linear-gradient(135deg,rgba(255,170,0,.85),rgba(255,68,68,.85));transform:rotateY(-90deg) translateZ(calc(var(--cube-size)/2))}
+    .right{background:linear-gradient(135deg,rgba(118,75,162,.85),rgba(255,170,0,.85));transform:rotateY(90deg) translateZ(calc(var(--cube-size)/2))}
+    .top{background:linear-gradient(135deg,rgba(0,221,136,.85),rgba(255,68,68,.85));transform:rotateX(90deg) translateZ(calc(var(--cube-size)/2))}
+    .bottom{background:linear-gradient(135deg,rgba(102,126,234,.85),rgba(0,221,136,.85));transform:rotateX(-90deg) translateZ(calc(var(--cube-size)/2))}
+
+    /* Report Content Styles */
+    .report-content{padding:50px 40px}
+    .report-title{font-size:2.2em;color:#1e3c72;margin-bottom:15px;text-align:center}
+    .report-subtitle{font-size:1.1em;color:#666;margin-bottom:40px;text-align:center}
+    
+    .section{margin-bottom:50px}
+    .section-header{background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:15px 25px;border-radius:8px;margin-bottom:25px;cursor:pointer;transition:all 0.3s;display:flex;justify-content:space-between;align-items:center}
+    .section-header:hover{transform:translateX(5px);box-shadow:0 5px 15px rgba(102,126,234,0.3)}
+    .section-header h2{font-size:1.5em;margin:0}
+    .toggle-icon{font-size:1.2em;transition:transform 0.3s}
+    .toggle-icon.open{transform:rotate(180deg)}
+    
+    .section-content{padding:0 25px;overflow:hidden;max-height:0;transition:max-height 0.5s ease-out}
+    .section-content.open{max-height:10000px}
+    
+    .subsection{margin-bottom:30px;padding:20px;background:#f8f9fa;border-left:4px solid #667eea;border-radius:5px}
+    .subsection h3{color:#1e3c72;margin-bottom:15px;font-size:1.3em}
+    .subsection h4{color:#2a5298;margin:20px 0 10px 0;font-size:1.1em}
+    
+    .deal-table{width:100%;border-collapse:collapse;margin:20px 0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+    .deal-table th{background:linear-gradient(135deg,#1e3c72,#2a5298);color:#fff;padding:15px;text-align:left;font-weight:600}
+    .deal-table td{padding:15px;border-bottom:1px solid #e0e0e0}
+    .deal-table tr:hover{background:#f5f5f5}
+    
+    .tool-card{background:#fff;border:2px solid #667eea;border-radius:8px;padding:20px;margin:15px 0;transition:all 0.3s;cursor:pointer}
+    .tool-card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(102,126,234,0.2)}
+    .tool-name{font-weight:700;color:#1e3c72;font-size:1.2em;margin-bottom:10px}
+    .tool-desc{color:#555;line-height:1.8}
+    
+    .stat-box{display:inline-block;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:25px 35px;border-radius:10px;margin:10px;text-align:center;min-width:200px;box-shadow:0 5px 15px rgba(102,126,234,0.3)}
+    .stat-number{font-size:2.5em;font-weight:800;margin-bottom:5px}
+    .stat-label{font-size:0.9em;opacity:0.9}
+    
+    .highlight-box{background:linear-gradient(135deg,rgba(102,126,234,0.1),rgba(118,75,162,0.1));border-left:5px solid #667eea;padding:20px;margin:20px 0;border-radius:5px}
+    .highlight-box strong{color:#1e3c72}
+    
+    .event-item{padding:15px;margin:10px 0;background:#fff;border-left:4px solid #764ba2;border-radius:5px;box-shadow:0 2px 5px rgba(0,0,0,0.05)}
+    .event-date{font-weight:700;color:#667eea;margin-bottom:5px}
+    .event-title{font-weight:600;color:#1e3c72;margin-bottom:5px}
+    
+    .key-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin:30px 0}
+    .theme-card{background:#fff;border-top:5px solid #667eea;padding:25px;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,0.1);transition:all 0.3s}
+    .theme-card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(102,126,234,0.2)}
+    .theme-icon{font-size:2.5em;margin-bottom:15px}
+    .theme-title{font-size:1.2em;font-weight:700;color:#1e3c72;margin-bottom:10px}
+    .theme-desc{color:#555;line-height:1.7}
+    
+    .region-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;margin:30px 0}
+    .region-card{background:#fff;padding:25px;border-radius:10px;border:2px solid #e0e0e0;transition:all 0.3s}
+    .region-card:hover{border-color:#667eea;box-shadow:0 5px 15px rgba(102,126,234,0.2)}
+    .region-title{font-size:1.4em;font-weight:700;color:#1e3c72;margin-bottom:15px;padding-bottom:10px;border-bottom:2px solid #667eea}
+    
+    .timeline{position:relative;padding:20px 0}
+    .timeline-item{position:relative;padding:20px 30px;margin:20px 0;background:#fff;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-left:50px}
+    .timeline-item::before{content:'';position:absolute;left:-40px;top:25px;width:20px;height:20px;background:#667eea;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px #667eea}
+    .timeline-month{font-weight:700;color:#667eea;font-size:1.1em;margin-bottom:10px}
+    
+    @media (max-width: 768px){
+      .report-content{padding:30px 20px}
+      .section-header{padding:12px 20px}
+      .key-themes{grid-template-columns:1fr}
+      .region-grid{grid-template-columns:1fr}
+      .stat-box{min-width:150px;padding:20px 25px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <div class="header">
+      <div class="logo-container" id="header-cube"></div>
+      <div class="brand-name">insights3D</div>
+      <div class="brand-tagline">Data-Driven. Digital. Decoded by AI</div>
+    </div>
+
+    <!-- REPORT CONTENT -->
+    <div class="report-content">
+      <h1 class="report-title">Market Research Trends & Happenings</h1>
+      <p class="report-subtitle">Comprehensive Analysis: August - September 2025</p>
+      
+      <div class="highlight-box">
+        <strong>Executive Summary:</strong> The MR/Insights/ResearchTech space experienced a surge of innovation during August-September 2025, characterized by AI-driven transformation, strategic consolidation, and the emergence of agentic research assistants. While global M&A hit record values, deal volumes decreased, with capital concentrating in fewer but larger tech/AI investments. The dominant theme is AI agentification embedded into core MR workflows, marking a fundamental shift from standalone reports to integrated insight platforms.
+      </div>
+
+      <div class="key-themes">
+        <div class="theme-card">
+          <div class="theme-icon">🤖</div>
+          <div class="theme-title">AI Agentification</div>
+          <div class="theme-desc">AI assistants are no longer gimmicks but core infrastructure, with conversational interfaces and built-in analysis becoming standard.</div>
+        </div>
+        <div class="theme-card">
+          <div class="theme-icon">🔗</div>
+          <div class="theme-title">Consolidation Wave</div>
+          <div class="theme-desc">PE and strategic acquisitions locking in value across CX, product experimentation, and feedback analytics domains.</div>
+        </div>
+        <div class="theme-card">
+          <div class="theme-icon">🧩</div>
+          <div class="theme-title">Modular Architecture</div>
+          <div class="theme-desc">Shift from monolithic platforms to API-first, integrable tools that plug into existing workflows.</div>
+        </div>
+        <div class="theme-card">
+          <div class="theme-icon">⚠️</div>
+          <div class="theme-title">Market Stress</div>
+          <div class="theme-desc">Behavioral/field insight models under pressure as capital demands efficiency and automation.</div>
+        </div>
+      </div>
+
+      <!-- Section 1: M&A and Funding -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>💼 M&A, Funding & Structural Moves</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="subsection">
+            <h3>Major Deals & Strategic Transactions</h3>
+            <table class="deal-table">
+              <thead>
+                <tr>
+                  <th>Deal / Company</th>
+                  <th>Details</th>
+                  <th>Strategic Implication</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>i-Genie</strong><br>$7.5M Series A</td>
+                  <td>AI-powered insights assistant for researchers. Raised September 2025, led by deep-tech and SaaS investors.</td>
+                  <td>Part of the "research agent boom" - building copilots for survey creation, data synthesis, reports. Supports 25+ countries, 20+ languages with "Presto" agentic assistant. Trevor Sumner named CEO.</td>
+                </tr>
+                <tr>
+                  <td><strong>Metaforms</strong><br>$9M Series A</td>
+                  <td>Autonomous AI agents to automate MR agency workflows.</td>
+                  <td>Reinforces automation and operations-focused AI in MR theme.</td>
+                </tr>
+                <tr>
+                  <td><strong>QuMind</strong><br>Acquired by Largo.ai</td>
+                  <td>Consolidation of AI-driven MR and insight platform tools.</td>
+                  <td>Potential integration of user communities and advanced ML insight engines.</td>
+                </tr>
+                <tr>
+                  <td><strong>Streetbees</strong><br>Seeking buyer</td>
+                  <td>AI-based behavioral insight firm under financial pressure.</td>
+                  <td>Signals that not all AI-MR bets are sustainable; stress on labor/field-heavy models.</td>
+                </tr>
+                <tr>
+                  <td><strong>OpenAI</strong><br>Acquired Statsig (~$1.1B)</td>
+                  <td>Product experimentation platform absorbed into OpenAI ecosystem.</td>
+                  <td>Could reshape how experimentation and insight are embedded in product dev loops.</td>
+                </tr>
+                <tr>
+                  <td><strong>Thoma Bravo</strong><br>Acquired Verint (~$2B)</td>
+                  <td>PE-led addition to growing CX/UX ecosystem (Medallia, UserTesting, etc.)</td>
+                  <td>Big bets on experience analytics. CX and MR lines continue to blur.</td>
+                </tr>
+              </tbody>
+            </table>
+            
+            <div class="highlight-box">
+              <strong>Key Insight:</strong> i-Genie's raise confirms strong investor appetite for LLM-native, research-specific assistants that understand insight workflows, not just text generation. The Series A suggests it's past MVP stage - likely in active enterprise pilots or scaling phase.
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Global M&A Context</h3>
+            <div style="text-align:center;margin:30px 0">
+              <div class="stat-box">
+                <div class="stat-number">$2.6T</div>
+                <div class="stat-label">Global M&A YTD (Aug 2025)</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">+28%</div>
+                <div class="stat-label">Value Growth YoY</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">-16%</div>
+                <div class="stat-label">Deal Count Decline</div>
+              </div>
+            </div>
+            <p>Q3 2025 saw historic paradoxes: record high total deal values but lowest transaction volume in decades. Tech/AI/data/infrastructure deals disproportionately driving value growth - fewer but bigger deals dominating the landscape.</p>
+          </div>
+
+          <div class="subsection">
+            <h3>Regional Breakdown</h3>
+            <div class="region-grid">
+              <div class="region-card">
+                <div class="region-title">🇺🇸 North America</div>
+                <h4>Highlights:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>Deal value rose relative to last year with fewer but larger deals</li>
+                  <li>Private Equity central to high-value August deals</li>
+                  <li>i-Genie (US-based) raised $7.5M Series A in late September</li>
+                  <li>Founded by former Unilever execs Stan Sthanunathan & Paul van Gendt</li>
+                  <li>No major pure MR firm M&A publicly reported</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">🇪🇺 Europe / EMEA</div>
+                <h4>Highlights:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>Activity lagged behind US and Asia in H1 2025</li>
+                  <li>Dealmakers expect H2 2025 rebound</li>
+                  <li>Private equity and tech M&A (AI/fintech) gaining traction</li>
+                  <li>Dashmote (Dutch analytics) secured $6M Series A1 in early October</li>
+                  <li>No major European MR firm acquisitions/funding in Aug-Sep</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">🌏 Asia / APAC / India</div>
+                <h4>Highlights:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>Among fastest-growing regions - dealmaking doubled YTD</li>
+                  <li>Few public MR niche funding/M&A events in Aug-Sep</li>
+                  <li>MRSI 33rd Annual Seminar in Delhi (11-12 Sep) - event not M&A</li>
+                  <li>No pure-play Indian MR firm funding/acquisition reported publicly</li>
+                  <li>Regulatory/market constraints may slow public announcements</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Tool & Product Innovations -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>🚀 Tool & Product Innovations</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-month">AUGUST 2025</div>
+              <h4 style="color:#1e3c72;margin-bottom:15px">AI Assistants & Agent Integrations</h4>
+              
+              <div class="tool-card">
+                <div class="tool-name">Alida - AI Assistant for UX Research</div>
+                <div class="tool-desc">Launched comprehensive AI assistant specifically designed for user experience research workflows.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Cint - "Luci" AI Assistant</div>
+                <div class="tool-desc">Unveiled inside Lucid Measurement suite - embedded AI for measurement and insights tasks.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Zigpoll, 1Flow, Julius AI, Sogolytics</div>
+                <div class="tool-desc">Multiple embedded survey/feedback/analysis tools with AI capabilities launched or enhanced.</div>
+              </div>
+
+              <h4 style="color:#1e3c72;margin:25px 0 15px 0">New Platform Entrants</h4>
+              
+              <div class="tool-card">
+                <div class="tool-name">MX8 Labs</div>
+                <div class="tool-desc">Launched from beta claiming to speed up survey/marketing/customer feedback results significantly.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Rubiklab</div>
+                <div class="tool-desc">Data integration + social/NLP analytics tool for comprehensive insight gathering.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Quno</div>
+                <div class="tool-desc">AI-powered MR platform tracking AI-driven search visibility and consumer search behavior.</div>
+              </div>
+
+              <h4 style="color:#1e3c72;margin:25px 0 15px 0">Feature Expansions & Modules</h4>
+              
+              <div class="tool-card">
+                <div class="tool-name">PG Forsta - Integrated Focus Groups</div>
+                <div class="tool-desc">Added integrated focus group capabilities to its Human Experience (HX) platform.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Livepanel - N-Infinite Updates</div>
+                <div class="tool-desc">Synthetic data/augmented data tool got API and open-ended response processing updates.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Yogi - Ask Yogi</div>
+                <div class="tool-desc">NLP interface to query customer feedback datasets with natural language.</div>
+              </div>
+
+              <h4 style="color:#1e3c72;margin:25px 0 15px 0">Novel Research Modalities</h4>
+              
+              <div class="tool-card">
+                <div class="tool-name">RealEye - Re:Connect</div>
+                <div class="tool-desc">Webcam eye-tracking tool enabling text dictation via eye movement - accessibility breakthrough.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Discuss - AI Agents & Vibe Coding</div>
+                <div class="tool-desc">Added AI agents for moderation plus innovative "vibe coding" sentiment analysis.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">SightX - Async Video Interviews</div>
+                <div class="tool-desc">Introduced asynchronous video interview capability for flexible research timing.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Chatifo</div>
+                <div class="tool-desc">Launched platform for advanced interview analysis (AI + sentiment + summary generation).</div>
+              </div>
+
+              <h4 style="color:#1e3c72;margin:25px 0 15px 0">Innovation Labs</h4>
+              
+              <div class="tool-card">
+                <div class="tool-name">quantilope - "quantilabs"</div>
+                <div class="tool-desc">Rolled out playground/early-access lab for testing new features before wide release.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Aether</div>
+                <div class="tool-desc">AI narrative/report builder surfaced - automated storytelling from research data.</div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-month">SEPTEMBER 2025</div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Trajaan</div>
+                <div class="tool-desc">Search intelligence tool using AI to analyze consumer search behavior, trends, and intent patterns.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Lodoy</div>
+                <div class="tool-desc">Market validation platform using simulated audiences to test product ideas/marketing content in ~4 minutes.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Stella</div>
+                <div class="tool-desc">AI-powered tool to process & analyze text, images, and documents for broader research support.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Beamer</div>
+                <div class="tool-desc">Feedback/in-app feedback/prioritization tool for product and experience teams.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">NeoPulse by DataDiggers</div>
+                <div class="tool-desc">Quarterly barometer for public/B2B sentiment tracking in the United States market.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Conjointly - Deep Probe</div>
+                <div class="tool-desc">Rolled out automated survey analysis features with deep analytical capabilities.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">CoLoop - Chat 2.0 Beta</div>
+                <div class="tool-desc">Improved analysis, citations, and domain accuracy in conversational research interface.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Pureprofile - AI Coding Tool</div>
+                <div class="tool-desc">Launched AI coding tool specifically for open-text survey response analysis.</div>
+              </div>
+              
+              <div class="tool-card">
+                <div class="tool-name">Cursory Tech - Brisk® Ops Transformation</div>
+                <div class="tool-desc">Introduced operational support/services platform upgrades.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Academic & Research-Tech Advances</h3>
+            
+            <div class="tool-card">
+              <div class="tool-name">MaRGen - LLM-Based Multi-Agent Framework</div>
+              <div class="tool-desc">
+                Revolutionary automated market research/report generation system using multiple specialized agents:
+                <ul style="margin:15px 0 10px 20px;line-height:2">
+                  <li><strong>Researcher Agent:</strong> Gathers and analyzes data</li>
+                  <li><strong>Reviewer Agent:</strong> Quality checks and validates findings</li>
+                  <li><strong>Writer Agent:</strong> Constructs narrative reports</li>
+                  <li><strong>Retriever Agent:</strong> Sources relevant information</li>
+                </ul>
+                <strong>Performance:</strong> Generates detailed 6-page reports in ~7 minutes at low cost. Includes LLM-based self-evaluation and iterative review mechanism for quality assurance.
+              </div>
+            </div>
+            
+            <div class="tool-card">
+              <div class="tool-name">SCANAR + AIDOC</div>
+              <div class="tool-desc">Research on AI-accelerated horizon scanning using information retrieval and ranking methods. Gaining adoption awareness in strategic foresight and trend analysis applications.</div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <strong>Dominant Trend:</strong> AI agentification and modular assistants are becoming embedded infrastructure in research tools. Hybrid modalities rising (conversational/video/voice/AI-moderated). New entrants focus on validation, feedback loops, synthetic data, and embedding insight into operational flows. Research-tech migrating from monolithic suites toward modular, API-driven integrated stacks.
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Events & Community -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>🎤 Events, Seminars & Industry Gatherings</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="subsection">
+            <h3>Major Events August-September 2025</h3>
+            
+            <div class="event-item">
+              <div class="event-date">11-12 September 2025 • Delhi NCR, India</div>
+              <div class="event-title">MRSI 33rd Annual Market Research Seminar</div>
+              <p>Theme: <em>"Power of And"</em> - combining strategy + intuition, left & right brain thinking. Approximately 700 delegates attended with ~20 original research papers presented. Major annual event for Indian market research community showcasing latest methodologies and insights.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">2-3 September 2025 • Australia</div>
+              <div class="event-title">Human Insights Conference</div>
+              <p>Hosted by BPMRG (Business and Professional Market Research Group). Focus on human-centered research approaches and qualitative methodologies in APAC region.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">28 September - 1 October 2025 • Prague, Czech Republic</div>
+              <div class="event-title">ESOMAR Congress 2025 - Reimagine</div>
+              <p>Flagship global ESOMAR event. Theme: <em>"Reimagine the future of insights"</em>. Premier international gathering for market research professionals, featuring latest innovations, thought leadership, and networking opportunities.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">4 June - 1 November 2025 (ongoing) • Various APAC Cities</div>
+              <div class="event-title">ESOMAR Asia Pacific Connect / APAC Renewal Tour</div>
+              <p>Continuing series of regional ESOMAR Connect sessions across Asia Pacific, with scheduled sessions through October/November. Regional engagement and knowledge sharing initiative.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">September 2025 • Online</div>
+              <div class="event-title">NewMR Webinar / Innovation Update</div>
+              <p>Recurring monthly series by NewMR/Market Research community. September edition continued to spotlight emerging MR technology and innovation trends. Global audience participation.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">October 2025 & Beyond</div>
+              <div class="event-title">Merlien Institute - Qual360 / UX360</div>
+              <p>Calendar shows robust activity for remainder of 2025 including Qual360 APAC in October. Companies often time product launches and partnerships around these events.</p>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Podcasts & Founder Spotlight</h3>
+            
+            <div class="event-item">
+              <div class="event-date">August 2025</div>
+              <div class="event-title">The Founders & Leaders Series: Matteo Cera (CEO, Glaut)</div>
+              <p>Featured interview discussing how AI-moderated interviews (AIMIs) are reshaping market research. Explored the future of conversational research methodologies and the role of AI in qualitative insight gathering.</p>
+            </div>
+            
+            <div class="highlight-box">
+              <strong>Industry Note:</strong> Events serve as both signal moments and launch platforms. These gatherings are hotbeds for new product announcements, prototypes, partnerships, and community networking. Research Tools Radar itself functions as a quasi-industry "event" with weekly publication of new tool launches, acquisitions, and feature updates.
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Regional Event Context</h3>
+            <div class="region-grid">
+              <div class="region-card">
+                <div class="region-title">Global / Multi-Region</div>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>ESOMAR Congress (Prague) - flagship global event</li>
+                  <li>NewMR Innovation series - continuing global reach</li>
+                  <li>Merlien/Qual360/UX360 - active 2025 roadmaps</li>
+                  <li>Weekly Research Tools Radar publications</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">India / APAC Specific</div>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>MRSI Seminar (Delhi) - 700 delegates, 20 papers</li>
+                  <li>Human Insights Conference (Australia/BPMRG)</li>
+                  <li>ESOMAR APAC Renewal Tour - ongoing through November</li>
+                  <li>Qual360 APAC and regional UX360 events pipeline active</li>
+                  <li>Local/regional webinars common but less globally tracked</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Business Metrics & Industry Health -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>📊 Business Metrics, Industry Signals & Stress</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="subsection">
+            <h3>Financial Stress & Market Dynamics</h3>
+            
+            <div class="highlight-box" style="border-left-color:#ff4444">
+              <strong>⚠️ Streetbees Under Pressure:</strong> The AI-based behavioral insight firm entered financial distress in August 2025 and is actively seeking a buyer. This signals stress in business models relying heavily on field/in-the-moment behavioral insight collection. Not all AI-MR bets are proving sustainable - especially labor-intensive operational models facing margin pressure.
+            </div>
+            
+            <div class="tool-card">
+              <div class="tool-name">Data Pricing Inflation</div>
+              <div class="tool-desc">
+                <strong>Private market data vendors pushing fees up by 30-40%</strong> due to surging demand with limited supply flexibility. While less MR-specific, this trend impacts specialized data services costs across the research ecosystem. Raises pressure on clients to demand efficiency, synthetic/proxy methods, and innovation in data sourcing.
+              </div>
+            </div>
+            
+            <div class="tool-card">
+              <div class="tool-name">M&A Environment: Concentration of Capital</div>
+              <div class="tool-desc">
+                Global M&A showing <strong>fewer but larger deals</strong> - value surging while volume shrinks. Capital concentrating in fewer transactions suggests small/mid-size MR firms may find it harder to attract large exits or fundraising rounds. Tech/AI/infrastructure deals disproportionately driving value growth.
+              </div>
+            </div>
+            
+            <div class="tool-card">
+              <div class="tool-name">MR/CX/Experience Integration Pressure</div>
+              <div class="tool-desc">
+                Lines between customer experience (CX), analytics, insight, and operations increasingly blurring. This creates both <strong>opportunity</strong> (expanded value proposition) and <strong>threat</strong> (disintermediation risk) for legacy MR vendors who don't adapt to integrated insight delivery models.
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Regional Business Health Indicators</h3>
+            
+            <div class="region-grid">
+              <div class="region-card">
+                <div class="region-title">Global / Cross-Region</div>
+                <h4>Signals:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li><strong>Streetbees distress:</strong> Behavioral/in-the-moment insight models under stress</li>
+                  <li><strong>Specialized data cost inflation:</strong> Some vendors pushing 30-40% increases</li>
+                  <li><strong>Capital concentration:</strong> Fewer but larger deals - harder for small/mid MR firms</li>
+                  <li><strong>PE activity strong:</strong> Private equity actively consolidating CX/analytics space</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">United States</div>
+                <h4>Signals:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li><strong>i-Genie Series A success:</strong> Investors backing MR tech/AI in consumer insights</li>
+                  <li><strong>Strong VC appetite:</strong> LLM-native research assistants attracting capital</li>
+                  <li><strong>PE dominance:</strong> Private equity central to high-value deals</li>
+                  <li><strong>Integration trend:</strong> MR tools embedding into product/experimentation platforms</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">Europe / EMEA</div>
+                <h4>Signals:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li><strong>Absence of large MR deals:</strong> MR not yet central to Europe's AI/tech narrative</li>
+                  <li><strong>Focus elsewhere:</strong> Capital flowing to fintech, medtech vs pure MR</li>
+                  <li><strong>H2 rebound expected:</strong> Dealmakers anticipating increased activity</li>
+                  <li><strong>Regulatory advantage:</strong> Strong EU regulation can become competitive edge</li>
+                </ul>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">India / APAC</div>
+                <h4>Signals:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li><strong>Conservative funding:</strong> MR industry using regional capital (less visible globally)</li>
+                  <li><strong>Infrastructure gaps:</strong> Some constraints on tech adoption speed</li>
+                  <li><strong>Strong fundamentals:</strong> Growing consumer markets, regional diversity</li>
+                  <li><strong>Event activity robust:</strong> MRSI and regional conferences thriving</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="highlight-box">
+            <strong>Critical Insight:</strong> The health of MR vendors is increasingly tied to their ability to embed insight into product, CX, and operational stacks rather than selling standalone reports. Firms that remain in traditional "report delivery" models face disintermediation risk as clients demand real-time, integrated, actionable insights.
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Personnel & Leadership -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>👥 Personnel & Leadership Moves</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="subsection">
+            <p style="margin-bottom:20px">Publicly visible C-level/executive moves in core MR firms were limited during this window, as MR firms tend to operate below mainstream business media radar. However, several notable developments emerged:</p>
+            
+            <div class="event-item">
+              <div class="event-date">September 2025</div>
+              <div class="event-title">i-Genie Leadership Restructuring</div>
+              <p><strong>Trevor Sumner named CEO</strong>, working alongside founders Stan Sthanunathan and Paul van Gendt (both former Unilever executives). This leadership structure balances operational execution (Sumner) with deep insights industry expertise (founders), positioning for enterprise scaling.</p>
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">August 2025</div>
+              <div class="event-title">Matteo Cera (Glaut) - Thought Leadership</div>
+              <p><strong>CEO of Glaut</strong> actively raising visibility through podcast appearances and public discourse on AI-moderated research. Positioning Glaut as a thought leader in the AI-moderated interviews (AIMIs) space and shaping industry conversation around conversational research methodologies.</p>
+            </div>
+            
+            <div class="highlight-box">
+              <strong>Limited Visibility:</strong> No high-profile public announcements of C-level shifts in major MR incumbents (Kantar, Nielsen, Ipsos, etc.) surfaced in August-September within available public channels. This is typical for the industry where leadership changes often aren't widely publicized unless tied to major strategic pivots or investor relations requirements.
+            </div>
+            
+            <div class="event-item">
+              <div class="event-date">Expected Post-Acquisition</div>
+              <div class="event-title">M&A-Driven Leadership Changes</div>
+              <p>In acquired/consolidating players such as <strong>Largo.ai's acquisition of QuMind</strong> and <strong>Thoma Bravo's acquisition of Verint</strong>, leadership churn typically follows but has not yet been publicly disclosed. These transitions usually occur 3-6 months post-acquisition as integration strategies solidify.</p>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Industry Leadership Trends</h3>
+            <p>Several broader patterns are visible in MR leadership dynamics:</p>
+            <ul style="margin-left:20px;line-height:2">
+              <li><strong>Founder-led startups gaining prominence:</strong> Tech-forward MR startups emphasizing founder visibility (Cera/Glaut, Sthanunathan-van Gendt/i-Genie) as competitive differentiation</li>
+              <li><strong>Executive experience matters:</strong> Investors backing teams with deep industry backgrounds (ex-Unilever, ex-agency, ex-tech platform experience)</li>
+              <li><strong>Quiet incumbents:</strong> Large traditional MR firms maintaining stable leadership without major public transitions</li>
+              <li><strong>PE-driven consolidation:</strong> Private equity acquisitions will likely drive leadership restructuring in 2026 as integration strategies mature</li>
+              <li><strong>Thought leadership as strategy:</strong> CEOs increasingly using content, podcasts, and conference circuits to build brand authority</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 6: Summary & Forward Signals -->
+      <div class="section">
+        <div class="section-header" onclick="toggleSection(this)">
+          <h2>🔮 Summary & Forward Signals</h2>
+          <span class="toggle-icon">▼</span>
+        </div>
+        <div class="section-content">
+          <div class="subsection">
+            <h3>Key Themes August-September 2025</h3>
+            
+            <div class="key-themes">
+              <div class="theme-card">
+                <div class="theme-icon">🤖</div>
+                <div class="theme-title">AI/Agentization Infrastructure</div>
+                <div class="theme-desc">No longer a gimmick - AI is creeping into core MR tech through assistants, conversational interfaces, and built-in analysis capabilities across the entire research workflow.</div>
+              </div>
+              
+              <div class="theme-card">
+                <div class="theme-icon">💰</div>
+                <div class="theme-title">Consolidation & Capital Plays</div>
+                <div class="theme-desc">PE and strategic acquisitions locking in value in adjacent domains (CX, product experimentation, feedback analytics). Concentration of capital in fewer, larger transactions.</div>
+              </div>
+              
+              <div class="theme-card">
+                <div class="theme-icon">🔌</div>
+                <div class="theme-title">Modular/API-First Stacks</div>
+                <div class="theme-desc">New entrants favor flexible, integrable tools that plug into existing workflows rather than monolithic platforms. Composable research technology architecture emerging.</div>
+              </div>
+              
+              <div class="theme-card">
+                <div class="theme-icon">⚠️</div>
+                <div class="theme-title">Behavioral Model Stress</div>
+                <div class="theme-desc">Pure-play behavioral/field insight models (like Streetbees) under pressure. May foreshadow sector shake-out as margins compress and automation demands increase.</div>
+              </div>
+              
+              <div class="theme-card">
+                <div class="theme-icon">💵</div>
+                <div class="theme-title">Data Cost & Access Pressures</div>
+                <div class="theme-desc">Rising costs in specialized data domains push clients to demand efficiency, synthetic/proxy methods, and innovation in data sourcing and analysis.</div>
+              </div>
+              
+              <div class="theme-card">
+                <div class="theme-icon">🌐</div>
+                <div class="theme-title">Cross-Market Architecture</div>
+                <div class="theme-desc">Leading platforms emphasizing multi-country, multi-language capabilities from inception. Regional silos breaking down in favor of global-first design.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>What to Watch: Critical Questions for 2025-2026</h3>
+            
+            <div class="highlight-box">
+              <strong>🏢 Platform Strategy:</strong> Will large platforms (Qualtrics, Forsta, Nielsen, Kantar) absorb or build AI-first modules aggressively, or will they be disrupted by nimbler AI-native entrants? Integration vs. innovation dilemma intensifying.
+            </div>
+            
+            <div class="highlight-box">
+              <strong>🔄 Distressed Asset Consolidation:</strong> Who acquires distressed insight/behavioral firms (Streetbees and others likely to follow)? PE firms, strategic buyers, or will they shut down? Market signals for sustainable business models.
+            </div>
+            
+            <div class="highlight-box">
+              <strong>⚖️ Ethics & Regulation:</strong> How will standards, ethics, and privacy regulation shape AI-moderated research, especially voice/video/conversational methods? GDPR, CCPA, and emerging AI regulations will impact tool design.
+            </div>
+            
+            <div class="highlight-box">
+              <strong>🔗 Embedded Insight Pipes:</strong> The emergence of new "insight pipes" embedded directly in product stacks (experimentation platforms, analytics frameworks, operational dashboards). Research becoming infrastructure vs. service.
+            </div>
+            
+            <div class="highlight-box">
+              <strong>🌍 Regional Divergence:</strong> Will APAC/India develop distinct MR-tech ecosystems, or continue importing Western tools? Local innovation vs. global adoption patterns determining competitive dynamics.
+            </div>
+            
+            <div class="highlight-box">
+              <strong>💡 Synthetic Data Maturity:</strong> As synthetic/simulated data methods mature (Livepanel, Lodoy, etc.), will they gain mainstream acceptance or face quality/validity challenges? Regulatory and methodological questions ahead.
+            </div>
+          </div>
+
+          <div class="subsection">
+            <h3>Regional Outlook & Strategic Positioning</h3>
+            
+            <table class="deal-table">
+              <thead>
+                <tr>
+                  <th>Region</th>
+                  <th>Strengths / Tailwinds</th>
+                  <th>Risks / Constraints</th>
+                  <th>What to Watch (MR-Specific)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>U.S. / Americas</strong></td>
+                  <td>Strong VC/PE capital, deep tech stack, openness to innovation, enterprise buying power</td>
+                  <td>High costs, intense competition, regulation on data/privacy, market saturation</td>
+                  <td>More agentic insight startups (i-Genie model), MR tools integrated into product/experimentation platforms, AI-first research infrastructure</td>
+                </tr>
+                <tr>
+                  <td><strong>Europe / EMEA</strong></td>
+                  <td>Strong regulation (can become competitive advantage), talent base, cross-border firms, privacy leadership</td>
+                  <td>Slower funding cycles, regulatory overhead, market fragmentation, economic headwinds</td>
+                  <td>MR tool adoption in CX/compliance domains, consolidation of mid-size MR shops, EU data/AI regulation impacts on tool design</td>
+                </tr>
+                <tr>
+                  <td><strong>Asia / APAC & India</strong></td>
+                  <td>Growing consumer markets, regional diversity (languages, behaviors), demand for scalable insight tech, mobile-first adoption</td>
+                  <td>Infrastructure gaps, capital scarcity for niche MR tech, less visibility for startups, regulatory uncertainty</td>
+                  <td>Local MR tech/platform launches, regional alliances, cross-border expansion of regional MR firms, mobile-first research tools</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="subsection">
+            <h3>Strategic Evolution: From Reports to Infrastructure</h3>
+            <p style="font-size:1.1em;line-height:1.9;margin-bottom:20px">
+              From August through September 2025, the MR/insight-tech domain experienced a fundamental repositioning. The narrative shifted from "research as a service" to "insights as infrastructure." Strategic imperatives driving this transformation:
+            </p>
+            
+            <div class="region-grid">
+              <div class="region-card">
+                <div class="region-title">From → To</div>
+                <h4>Standalone Reports → Embedded Decision Loops</h4>
+                <p>MR firms must embed insights in product, marketing, and operational decision flows rather than delivering periodic reports.</p>
+                
+                <h4>Human-Heavy Analysis → AI/Agentic Assistance</h4>
+                <p>Transition from manual analysis to AI-augmented workflows with autonomous agents handling routine tasks.</p>
+                
+                <h4>Monolithic Platforms → Modular Stacks</h4>
+                <p>Evolution from all-in-one suites to integrable, API-first components that compose into custom workflows.</p>
+                
+                <h4>Local Silos → Cross-Market Architecture</h4>
+                <p>Shift from region-specific tools to multi-language, multi-country platforms designed for global scale from day one.</p>
+              </div>
+              
+              <div class="region-card">
+                <div class="region-title">Competitive Implications</div>
+                <h4>Winners Will:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>Embed AI natively into research workflows</li>
+                  <li>Offer API-first, composable architectures</li>
+                  <li>Demonstrate ROI through operational integration</li>
+                  <li>Scale across markets/languages efficiently</li>
+                  <li>Balance automation with human judgment</li>
+                </ul>
+                
+                <h4>Losers Will:</h4>
+                <ul style="margin-left:20px;line-height:2">
+                  <li>Remain in traditional report-delivery models</li>
+                  <li>Resist AI integration or add superficial features</li>
+                  <li>Maintain labor-intensive operational models</li>
+                  <li>Fail to demonstrate clear, measurable value</li>
+                  <li>Ignore integration/embedding opportunities</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="highlight-box" style="background:linear-gradient(135deg,rgba(102,126,234,0.2),rgba(118,75,162,0.2));border-left:5px solid #1e3c72;padding:30px">
+            <h3 style="color:#1e3c72;margin-bottom:15px;font-size:1.4em">Bottom Line: The MR Industry at an Inflection Point</h3>
+            <p style="font-size:1.05em;line-height:1.9">
+              August-September 2025 marked a definitive inflection point where AI moved from experimental feature to core infrastructure in market research. The successful funding rounds (i-Genie, Metaforms), proliferation of AI-powered tools (20+ launches in 8 weeks), and consolidation activity (Statsig, Verint, QuMind) signal that the industry is undergoing fundamental transformation, not incremental evolution.
+            </p>
+            <p style="font-size:1.05em;line-height:1.9;margin-top:15px">
+              The next 12-18 months will determine which firms successfully navigate the transition from report-sellers to insight-infrastructure providers. Capital is concentrating, technology is commoditizing, and client expectations are rising. Traditional MR firms face an existential choice: integrate and automate, or risk disintermediation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="logo-container" id="footer-cube"></div>
+      <h3 style="font-size:1.8em;margin-bottom:15px;">insights3D</h3>
+      <p style="font-size:1em;margin-bottom:20px;opacity:.9;">Conversation Insights | Data-Driven. Digital. Decoded by AI</p>
+      <p style="font-size:1.1em;margin-bottom:10px;">© Copyright Insights3d.com</p>
+      <p style="font-size:1em;">Contact <a href="mailto:aneesh@insights3d.com" class="footer-link">aneesh@insights3d.com</a> to generate your custom report</p>
+    </div>
+  </div>
+
+  <script>
+    // Reusable function that renders a closed 6-face animated cube
+    function renderCube({ target, size = 80, emojis = ['📊','💡','📈','📉','🎯','🌐'] } = {}) {
+      const root = (typeof target === 'string') ? document.querySelector(target) : target;
+      if (!root) return;
+      const cube = document.createElement('div');
+      cube.className = 'cube';
+      cube.style.setProperty('--cube-size', size + 'px');
+      const faceClasses = ['front','back','left','right','top','bottom'];
+      faceClasses.forEach((cls, i) => {
+        const face = document.createElement('div');
+        face.className = 'cube-face ' + cls;
+        face.textContent = emojis[i] || '';
+        cube.appendChild(face);
+      });
+      root.appendChild(cube);
+    }
+
+    // Render cubes in header and footer
+    renderCube({ target: '#header-cube', size: 80 });
+    renderCube({ target: '#footer-cube', size: 50 });
+
+    // Toggle section functionality
+    function toggleSection(header) {
+      const content = header.nextElementSibling;
+      const icon = header.querySelector('.toggle-icon');
+      
+      if (content.classList.contains('open')) {
+        content.classList.remove('open');
+        icon.classList.remove('open');
+      } else {
+        content.classList.add('open');
+        icon.classList.add('open');
+      }
+    }
+
+    // Open first section by default
+    document.addEventListener('DOMContentLoaded', function() {
+      const firstSection = document.querySelector('.section-content');
+      const firstIcon = document.querySelector('.toggle-icon');
+      if (firstSection) {
+        firstSection.classList.add('open');
+        firstIcon.classList.add('open');
+      }
+    });
+  </script>
+</body>
+</html>
